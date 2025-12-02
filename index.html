@@ -1,357 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MODER GROUP PREMIUM KEY</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        @keyframes glowing {
-            0% { box-shadow: 0 0 5px #ff00ff; }
-            50% { box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff; }
-            100% { box-shadow: 0 0 5px #ff00ff; }
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODER GROUP </title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    font-family: 'Courier New', monospace;
+    color: white;
+    text-align: center;
+  }
 
-        body {
-            font-family: 'Courier New', monospace;
-            background-color: #0b0c10;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            min-height: 100vh;
-            margin: 0;
-            padding: 20px;
-            background-size: cover;
-        }
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 30px 10px;
+  }
 
-        .container {
-            width: 100%;
-            max-width: 500px;
-            border: 1px solid #1f2b4a;
-            border-radius: 10px;
-            background-color: #1a1a2e;
-            animation: glowing 3s infinite alternate;
-        }
+  .logo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #00ccff;
+    border: 2px solid #111;
+    animation: pulse 2s infinite alternate;
+  }
 
-        .header-box {
-            background: radial-gradient(circle at top, #1f2b4a, #0a0a1a 80%);
-            padding: 25px 15px;
-            text-align: center;
-            border-top-left-radius: 8px;
-            border-top-right-radius: 8px;
-            border-bottom: 2px solid #ff00ff;
-            position: relative;
-            overflow: hidden;
-        }
+  @keyframes pulse {
+    from { box-shadow: 0 0 25px #00ccff; }
+    to   { box-shadow: 0 0 50px #00ccff; }
+  }
 
-        /* ⭐ STATUS TEXT & ANIMATED ARROW ⭐ */
-        .status-text {
-            font-size: 14px;
-            color: #00ffff;
-            margin-bottom: 10px;
-            font-weight: bold;
-            text-shadow: 0 0 10px #00ffff;
-        }
+  h1 {
+    color: #00ccff;
+    font-size: 26px;
+    margin-top: 20px;
+  }
 
-        .arrow {
-            font-size: 16px;
-            animation: arrowBounce 1.2s infinite;
-        }
+  h2 {
+    color: #00ccff;
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
 
-        @keyframes arrowBounce {
-            0% { transform: translateY(0); }
-            50% { transform: translateY(4px); }
-            100% { transform: translateY(0); }
-        }
+  .generate-box {
+    border: 1px solid #00ccff;
+    padding: 10px;
+    margin: 10px auto;
+    width: 80%;
+    max-width: 320px;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #00ccff;
+  }
 
-        .logo {
-            width: 95px;
-            height: 95px;
-            border-radius: 50%;
-            border: 2px solid #ff00ff;
-            box-shadow: 0 0 15px #ff00ff;
-            margin-bottom: 10px;
-        }
+  .btn {
+    background-color: transparent;
+    border: 2px solid #00ccff;
+    color: #00ccff;
+    padding: 12px 28px;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
 
-        h1 {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 20px;
-            font-weight: 900;
-            text-transform: uppercase;
-            background: linear-gradient(90deg, #ff00ff, #00ffff, #ff00ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            animation: shine 4s linear infinite;
-            letter-spacing: 1px;
-            text-shadow: 0 0 20px rgba(255, 0, 255, 0.7);
-        }
+  .btn:hover {
+    background-color: #00ccff;
+    color: #000;
+    box-shadow: 0 0 15px #00ccff;
+  }
 
-        @keyframes shine {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
+  .telegram-box {
+    margin-top: 30px;
+    border: 1px solid #00ccff;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 340px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 
-        .console-box {
-            background-color: #000;
-            border: 1px solid #2a3e5c;
-            padding: 15px;
-            margin: 15px;
-            border-radius: 5px;
-            min-height: 150px;
-            max-height: 250px;
-            overflow-y: auto;
-        }
+  .telegram-box p {
+    color: #00ccff;
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
 
-        .console-output p {
-            margin: 5px 0;
-            font-size: 12px;
-            color: #00ff00;
-        }
+  .telegram-btn {
+    background: linear-gradient(90deg, #00ccff, #00ccff);
+    color: #087bff;
+    font-weight: bold;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
 
-        .console-output .error {
-            color: #ff00ff;
-            font-weight: bold;
-        }
+  .telegram-btn:hover {
+    transform: scale(1.05);
+  }
 
-        .form-area {
-            padding: 20px;
-            text-align: center;
-        }
-
-        .select-server {
-            font-weight: bold;
-            color: #00ffff;
-        }
-
-        select {
-            width: 100%;
-            padding: 10px;
-            margin-bottom: 15px;
-            border-radius: 5px;
-            background-color: #2a3e5c;
-            color: #fff;
-            border: 1px solid #3d5a80;
-        }
-
-        #main-action-btn {
-            background: linear-gradient(90deg, #ff00ff, #ff5722);
-            color: white;
-            padding: 15px 25px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 16px;
-            font-weight: bold;
-            width: 100%;
-            animation: glowing 1.5s infinite alternate;
-        }
-
-        #main-action-btn:hover {
-            opacity: 0.9;
-        }
-
-        #loading-text {
-            color: #e5ff70;
-            margin-top: 10px;
-            display: none;
-            font-weight: bold;
-        }
-
-        .progress-container {
-            width: 100%;
-            background-color: #1a1a2e;
-            border-radius: 5px;
-            margin-top: 10px;
-            height: 15px;
-            overflow: hidden;
-            display: none;
-        }
-
-        #progress-bar {
-            width: 0%;
-            height: 100%;
-            background: linear-gradient(90deg, #ff00ff, #00ffff);
-            transition: width 1s linear;
-        }
-
-        #access-key-box {
-            background-color: #000;
-            border: 2px solid #00ffff;
-            padding: 20px;
-            margin: 15px;
-            border-radius: 10px;
-            text-align: center;
-            display: none;
-            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
-        }
-
-        #access-key-display {
-            font-size: 1.2em;
-            color: #e5ff70;
-            margin-bottom: 10px;
-            border: 1px dashed #ff00ff;
-            background-color: #1a1a2e;
-            border-radius: 5px;
-            padding: 10px;
-            word-break: break-all;
-        }
-
-        #copy-btn {
-            background-color: #00ffff;
-            color: #000;
-            border: none;
-            padding: 8px 18px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        #copy-btn:hover {
-            background-color: #ff00ff;
-            color: white;
-        }
-
-        .protocol-section {
-            background-color: #161e38;
-            padding: 20px;
-            border-top: 1px solid #3d5a80;
-        }
-
-        .protocol-section h2 {
-            color: #00ffff;
-            font-size: 16px;
-        }
-
-        .footer-text {
-            font-size: 10px;
-            color: #555;
-            padding: 10px;
-        }
-    </style>
+  .key-box {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #00ccff;
+  }
+</style>
 </head>
 <body>
-    <div class="container">
 
-        <div class="header-box">
+<div class="container">
+  <div class="logo">
+    <img src="https://i.supaimg.com/84328cae-b9f0-4856-a560-4ee90f4566f2.jpg" alt="Logo">
+  </div>
 
-            <!-- ⭐ NEW STATUS TEXT + ARROW ⭐ -->
-            <p class="status-text">MODER GROUP SYSTEM ONLINE <span class="arrow">↓</span></p>
+  <h1>MODER GROUP</h1>
+  <h2></h2>
 
-            <img src="https://i.supaimg.com/84328cae-b9f0-4856-a560-4ee90f4566f2.jpg" alt="𝗗𝗥𝗔𝗚𝗢𝗡 𝗠𝗢𝗗𝗦 Logo" class="logo">
+  <div class="generate-box">– Press Generate –</div>
 
-            <h1> MODER GROUP PREMIUM KEY </h1>
-        </div>
+  <!-- MAIN BUTTONS -->
+  <button class="btn" onclick="generateKey()">GENERATE KEY</button>
+  <button class="btn" onclick="copyKey()">COPY KEY</button>
 
-        <div class="console-box">
-            <div id="console-output" class="console-output"></div>
-        </div>
+  <div class="key-box" id="keyBox"></div>
 
-        <div class="form-area">
-            <label class="select-server">SELECT SECURE SERVER</label>
-            <select id="server-select">
-                <option>SERVER 1 (LOW LATENCY)</option>
-                <option>SERVER 2 (STABLE)</option>
-                <option selected>SERVER 3 (ENCRYPTED)</option>
-            </select>
-            <button id="main-action-btn" onclick="startGeneration()">GENERATE ACCESS KEY</button>
+  <div class="telegram-box">
+    <p>❤️ Any Problem? Join Telegram!</p>
+    <button class="telegram-btn" onclick="window.open('https://t.me/+eFdm2_sCJ7ZlNmFl', '_blank')">Join Now</button>
+  </div>
+</div>
 
-            <div id="loading-text"><i class="fa fa-spinner fa-spin"></i> PROCESSING... PLEASE WAIT <span id="timer">10</span> SECONDS</div>
+<script>
 
-            <div class="progress-container" id="progress-container">
-                <div id="progress-bar"></div>
-            </div>
-        </div>
+  function generateKey() {
+    const prefix = "MODER="; 
+    const letters = "A8BCDEEHDBIWFGH015363IJKHSBSO2O37337393764HB4O10O1NDNXVAJ3O3ULMNOPQR0155380S73I3U93736G3NEJET98263EJEUVW3973HEEJXJEJEYZ";
+    let randomPart = "GROUP";
 
-        <div id="access-key-box">
-            <p style="color:#00ffff;">[SUCCESS] YOUR ACTIVATED KEY:</p>
-            <div id="access-key-display"></div>
-            <button id="copy-btn" onclick="copyKey()">Copy Key</button>
-            <p style="font-size:14px; color:#ff00ff;">KEY VALIDITY: **24 HOURS**</p>
-        </div>
+    for (let i = 0; i < 12; i++) {
+      randomPart += letters.charAt(Math.floor(Math.random() * letters.length));
+    }
 
-        <div class="protocol-section">
-            <h2>ACCESS PROTOCOL [SYSTEM]</h2>
-            <p><b>01</b> — SELECT SERVER & CLICK <b>'GENERATE ACCESS KEY'</b> TO INITIATE.</p>
-            <p><b>02</b> — WAIT FOR THE 10 SECOND ENCRYPTION PROCESS TO COMPLETE.</p>
-            <p><b>03</b> — YOUR KEY WILL BE DECRYPTED AND REVEALED INSTANTLY.</p>
-        </div>
+    const finalKey = prefix + randomPart;
 
-        <p class="footer-text">ACCESS PROTOCOL V3.1 | MODER GROUP MOD © 2025</p>
-    </div>
+    document.getElementById("keyBox").innerHTML =
+      "🔑 Your Key: <b>" + finalKey + "</b>";
+  }
 
-    <script>
-        const FINAL_KEY = "MODER GROUP 12 HOURS";
-        const TOTAL_TIME = 10;
-        let interval;
+  function copyKey() {
+    const keyText = document.getElementById("keyBox").innerText.replace("🔑 Your Key: ", "");
+    if (keyText.trim() !== "") {
+      navigator.clipboard.writeText(keyText);
+      alert("✅ Key copied to clipboard!");
+    } else {
+      alert("⚠️ Please generate a key first!");
+    }
+  }
 
-        function logMessage(msg, isError = false) {
-            const output = document.getElementById('console-output');
-            const p = document.createElement('p');
-            p.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
-            if (isError) p.classList.add('error');
-            output.appendChild(p);
-            output.scrollTop = output.scrollHeight;
-        }
+</script>
 
-        function startGeneration() {
-            const btn = document.getElementById('main-action-btn');
-            const loadingText = document.getElementById('loading-text');
-            const progress = document.getElementById('progress-container');
-            const bar = document.getElementById('progress-bar');
-            const keyBox = document.getElementById('access-key-box');
-            const keyDisplay = document.getElementById('access-key-display');
-            let time = TOTAL_TIME;
-
-            keyBox.style.display = 'none';
-            keyDisplay.textContent = '';
-            bar.style.width = '0%';
-            loadingText.style.display = 'block';
-            progress.style.display = 'block';
-            btn.disabled = true;
-
-            logMessage(">>> INITIALIZING SECURE ENCRYPTION SEQUENCE...");
-
-            interval = setInterval(() => {
-                time--;
-                document.getElementById('timer').textContent = time;
-                bar.style.width = ((TOTAL_TIME - time) / TOTAL_TIME * 100) + '%';
-
-                if (time <= 0) {
-                    clearInterval(interval);
-                    showKey();
-                }
-            }, 1000);
-        }
-
-        function showKey() {
-            document.getElementById('loading-text').style.display = 'none';
-            document.getElementById('progress-container').style.display = 'none';
-            document.getElementById('access-key-box').style.display = 'block';
-            document.getElementById('access-key-display').textContent = FINAL_KEY;
-            document.getElementById('main-action-btn').disabled = false;
-            logMessage("[SUCCESS] Key generation completed successfully!", true);
-        }
-
-        function copyKey() {
-            const keyText = document.getElementById('access-key-display').textContent;
-            navigator.clipboard.writeText(keyText).then(() => {
-                const btn = document.getElementById('copy-btn');
-                btn.textContent = "✅ Copied!";
-                btn.style.backgroundColor = "#00ff88";
-                setTimeout(() => {
-                    btn.textContent = "Copy Key";
-                    btn.style.backgroundColor = "#00ffff";
-                }, 1500);
-            });
-        }
-
-        window.onload = () => {
-            logMessage(">>> MODER GROUP SYSTEM ONLINE");
-            logMessage("[READY] Awaiting user command...");
-        };
-    </script>
 </body>
-</html>ô
+</html>
